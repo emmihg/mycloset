@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mix & Match | My Closet</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Thanh menu -->
+
+    <nav class="navbar">
+
+        <div class="logo">My Closet</div>
+
+        <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="wardrobe.html">My Wardrobe</a>
+    <a href="mixmatch.html" class="active">Mix &amp; Match</a>
+</div>
+
+    </nav>
+
+    <!-- Tiêu đề -->
+
+    <section class="studio-header">
+
+        <h1>Mix &amp; Match </h1>
+
+    </section>
+
+    <!-- Không gian phối đồ -->
+
+    <main class="studio-layout">
+
+        <!-- Tủ đồ bên trái -->
+
+        <aside class="studio-sidebar">
+
+            <h2>My Wardrobe</h2>
+            <input type="text"
+                 id="studioSearch"
+                placeholder="Tìm kiếm trang phục...">
+
+            <select id="studioFilter">
+
+                <option>Tất cả</option>
+                <option>Áo</option>
+                <option>Quần</option>
+                <option>Váy</option>
+                <option>Giày</option>
+                <option>Túi xách</option>
+                <option>Phụ kiện</option>
+
+            </select>
+
+            <p class="studio-hint">
+                Kéo hoặc bấm vào món đồ để phối.
+            </p>
+
+            <div id="studioWardrobe"></div>
+
+        </aside>
+
+        <!-- Bảng phối đồ bên phải -->
+
+        <section class="studio-workspace">
+
+            <div class="canvas-header">
+
+                <h2>Outfit Canvas</h2>
+
+                <button onclick="clearCanvas()">Làm mới</button>
+
+            </div>
+
+            <div id="outfitCanvas">
+
+                <p id="canvasHint">
+                    Kéo trang phục vào đây để bắt đầu
+                </p>
+
+            </div>
+
+            <!-- Công cụ chỉnh sửa -->
+
+           <<div class="studio-tools">
+
+                <button onclick="resizeItem(-10)">− Thu nhỏ</button>
+
+                <button onclick="resizeItem(10)">+ Phóng to</button>
+
+                <button onclick="rotateItem()">↻ Xoay</button>
+
+                <button onclick="removeItem()">Xóa món đồ</button>
+
+            </div>
+
+            </div>
+            <!-- Lưu outfit -->
+
+            <div class="outfit-save">
+
+                <input type="text"
+                       id="outfitName"
+                       placeholder="Đặt tên cho outfit...">
+
+                <button id="saveOutfitButton" onclick="saveOutfit()">
+                 ♡ Lưu outfit
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Bộ phối đồ đã lưu -->
+
+    <section class="saved-section">
+
+        <h2>My Saved Outfits</h2>
+
+        <div id="savedOutfits"></div>
+
+    </section>
+
+    <script src="mixmatch.js"></script>
+
+</body>
+</html>

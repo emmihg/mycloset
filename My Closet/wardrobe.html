@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Wardrobe | My Closet</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Thanh điều hướng -->
+
+    <nav class="navbar">
+
+        <div class="logo">My Closet</div>
+
+        <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="wardrobe.html" class="active">My Wardrobe</a>
+    <a href="mixmatch.html">Mix &amp; Match</a>
+</div>
+
+    </nav>
+
+    <!-- Tiêu đề trang -->
+
+    <section class="wardrobe-header">
+
+        <h1>My Wardrobe</h1>
+
+        <p>Mọi món đồ yêu thích của bạn, trong một không gian.</p>
+
+    </section>
+
+    <!-- Khu vực tủ đồ -->
+
+    <main class="wardrobe-container">
+
+        <!-- Thanh công cụ -->
+
+        <div class="wardrobe-toolbar">
+
+            <input type="search"
+                   id="searchInput"
+                   placeholder="Tìm kiếm trang phục...">
+
+            <button onclick="openForm()">
+                + Thêm món đồ
+            </button>
+
+        </div>
+
+        <!-- Bộ lọc -->
+
+        <div class="filters">
+
+            <button onclick="filterClothes('Tất cả')">Tất cả</button>
+            <button onclick="filterClothes('Áo')">Áo</button>
+            <button onclick="filterClothes('Quần')">Quần</button>
+            <button onclick="filterClothes('Váy')">Váy</button>
+            <button onclick="filterClothes('Giày')">Giày</button>
+            <button onclick="filterClothes('Túi xách')">Túi xách</button>
+            <button onclick="filterClothes('Phụ kiện')">Phụ kiện</button>
+
+        </div>
+
+        <!-- Nơi hiển thị quần áo -->
+<p id="clothesCount">0 món đồ trong tủ</p>
+        <div id="clothesGrid" class="clothes-grid"></div>
+
+    </main>
+
+    <!-- Hộp thoại thêm quần áo -->
+
+    <div id="uploadModal" class="modal">
+
+        <div class="modal-content">
+
+            <button class="close-btn" onclick="closeForm()">×</button>
+
+            <h2 id="formTitle">Thêm món đồ mới</h2>
+
+            <label for="clothesImage">Ảnh trang phục</label>
+            <input type="file" id="clothesImage" accept="image/*">
+            
+            <div id="pasteArea" tabindex="0">
+                 <span>♡</span>
+                 <p>Hoặc dán ảnh trực tiếp tại đây</p>
+                 <small>Ctrl + V</small>
+            </div>
+
+            <img id="imagePreview" alt="Ảnh xem trước">
+            <p id="processingStatus"></p>
+            <label for="clothesName">Tên món đồ</label>
+            <input type="text" id="clothesName" placeholder="Ví dụ: Áo len hồng">
+
+            <label for="clothesCategory">Loại trang phục</label>
+            <select id="clothesCategory">
+                <option>Áo</option>
+                <option>Quần</option>
+                <option>Váy</option>
+                <option>Giày</option>
+                <option>Túi xách</option>
+                <option>Phụ kiện</option>
+            </select>
+
+           <button id="saveClothesButton" onclick="addClothes()">
+             Lưu vào tủ đồ
+            </button>
+
+        </div>
+
+    </div>
+
+    <script>
+    window.backgroundRemovalReady = import(
+        "https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm"
+    ).then(module => module.default || module.removeBackground);
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

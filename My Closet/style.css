@@ -1,0 +1,777 @@
+
+body {
+    background-color: #FFF5F9;
+    font-family: Georgia, serif;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+h1 {
+    color: #E0218A;
+    font-size: 60px;
+}
+
+h2 {
+    color: #49263D;
+    font-size: 30px;
+}
+
+p {
+    color: #80546B;
+    font-size: 18px;
+}
+
+button {
+    background-color: #E0218A;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 15px 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+/* Thanh điều hướng */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FCE4EC;
+    padding: 20px 40px;
+    border-bottom: 2px solid #FFB6D9;
+}
+
+/* Logo */
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #AD1457;
+}
+
+/* Menu */
+
+.menu {
+    display: flex;
+    gap: 26px;
+}
+
+/* Các mục trong menu */
+
+.menu a {
+    text-decoration: none;
+    color: #49263D;
+    font-size: 16px;
+}
+
+/* Hiệu ứng khi di chuột */
+
+.menu a:hover {
+    color: #E0218A;
+}
+/* Font chữ toàn website */
+
+body {
+    font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+/* Font chữ tiêu đề và logo */
+
+h1, h2, .logo {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Font chữ nút bấm và menu */
+
+button, .menu a {
+    font-family: 'Be Vietnam Pro', sans-serif;
+}
+/* Banner trang chủ */
+
+.hero {
+    display: block;
+    background-color: #FFF5F9;
+    text-align: center;
+    padding: 50px 20px 80px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    color: #E0218A;
+    margin: 0 0 40px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    color: #49263D;
+    margin-bottom: 25px;
+}
+/* Khu vực chức năng */
+
+.features {
+    background-color: #FFFFFF;
+    padding: 50px 6%;
+    text-align: center;
+}
+
+.features h2 {
+    color: #AD1457;
+    font-size: 40px;
+}
+
+/* Chia bố cục thành 4 cột */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin: 35px auto 0;
+    max-width: 900px;
+}
+
+/* Thiết kế từng ô */
+
+.feature-card {
+    background-color: #FFF5F9;
+    padding: 20px;
+    border-radius: 26px;
+    box-shadow: 0 4px 15px #E0218A15;
+    transition: 0.3s;
+}
+
+/* Hình ảnh */
+
+.feature-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Tiêu đề */
+
+.feature-card h3 {
+    color: #AD1457;
+    font-size: 23px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* Mô tả */
+
+.feature-card p {
+    font-size: 14px;
+}
+
+/* Nút bấm */
+
+.feature-card button {
+    font-size: 14px;
+    padding: 12px 20px;
+}
+
+/* Hiệu ứng khi di chuột */
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px #E0218A30;
+}
+
+/* Hiển thị trên điện thoại */
+
+@media (max-width: 900px) {
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================
+   MY WARDROBE
+========================= */
+
+.menu a.active {
+    color: #E0218A;
+    font-weight: bold;
+}
+
+.wardrobe-header {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.wardrobe-header h1 {
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.wardrobe-container {
+    padding: 20px 6% 60px;
+}
+
+/* Thanh tìm kiếm */
+
+.wardrobe-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.wardrobe-toolbar input {
+    width: 350px;
+    max-width: 100%;
+    padding: 15px 20px;
+    border: 1px solid #FFB6D9;
+    border-radius: 30px;
+    background-color: white;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+/* Bộ lọc */
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.filters button {
+    background-color: white;
+    color: #AD1457;
+    border: 1px solid #FFB6D9;
+    font-size: 14px;
+    padding: 10px 20px;
+}
+
+.filters button:hover {
+    background-color: #E0218A;
+    color: white;
+}
+
+/* Bố cục tủ đồ */
+
+.clothes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 25px;
+}
+
+.clothes-card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px #E0218A15;
+    text-align: left;
+}
+
+.clothes-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    border-radius: 15px;
+    background-color: #FFF5F9;
+}
+
+.clothes-card h3 {
+    color: #AD1457;
+    font-size: 20px;
+}
+
+.clothes-card p {
+    font-size: 13px;
+}
+
+.delete-btn {
+    background-color: #FCE4EC;
+    color: #AD1457;
+    padding: 8px 15px;
+    font-size: 13px;
+}
+
+/* Hộp thoại thêm món đồ */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: #00000050;
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    position: relative;
+    background-color: #FFF5F9;
+    width: 400px;
+    max-width: 90%;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 25px;
+    border-radius: 25px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.modal-content h2 {
+    color: #AD1457;
+    text-align: center;
+}
+
+.modal-content label {
+    display: block;
+    margin: 15px 0 8px;
+    font-size: 14px;
+    color: #49263D;
+}
+
+.modal-content input,
+.modal-content select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #FFB6D9;
+    border-radius: 10px;
+    background-color: white;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.modal-content > button:last-child {
+    width: 100%;
+    margin-top: 25px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: transparent;
+    color: #AD1457;
+    font-size: 25px;
+    padding: 5px 10px;
+}
+
+#imagePreview {
+    display: none;
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-top: 15px;
+    border-radius: 15px;
+}
+
+.empty-message {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 60px 20px;
+    color: #AD1457;
+}
+
+/* Giao diện điện thoại */
+
+@media (max-width: 600px) {
+    .wardrobe-toolbar {
+        flex-direction: column;
+    }
+
+    .wardrobe-header h1 {
+        font-size: 40px;
+    }
+
+    .clothes-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .clothes-card img {
+        height: 150px;
+    }
+}
+#clothesCount {
+    color: #AD1457;
+    font-size: 14px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   MIX & MATCH STUDIO
+========================= */
+
+.studio-header {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.studio-header h1 {
+    color: #E0218A;
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.studio-layout {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 25px;
+    padding: 20px 5%;
+    text-align: left;
+}
+
+/* Tủ đồ bên trái */
+
+.studio-sidebar {
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.studio-sidebar h2 {
+    color: #AD1457;
+}
+
+.studio-sidebar select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #FFB6D9;
+    border-radius: 12px;
+    font-family: inherit;
+}
+
+.studio-hint {
+    font-size: 12px;
+    color: #80546B;
+}
+
+#studioWardrobe {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    max-height: 550px;
+    overflow-y: auto;
+}
+
+.studio-item {
+    background-color: #FFF5F9;
+    border-radius: 12px;
+    padding: 8px;
+    cursor: grab;
+    text-align: center;
+}
+
+.studio-item img {
+    width: 100%;
+    height: 110px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.studio-item p {
+    font-size: 12px;
+    color: #AD1457;
+    overflow-wrap: anywhere;
+}
+
+.studio-item:hover {
+    background-color: #FCE4EC;
+}
+
+/* Không gian phối đồ */
+
+.studio-workspace {
+    background-color: white;
+    padding: 25px;
+    border-radius: 20px;
+    min-width: 0;
+}
+
+.canvas-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.canvas-header h2 {
+    color: #AD1457;
+}
+
+.canvas-header button {
+    font-size: 13px;
+    padding: 10px 18px;
+}
+
+/* Bảng phối đồ */
+
+#outfitCanvas {
+    position: relative;
+    width: 100%;
+    height: 550px;
+    background-color: #FFFAFC;
+    border: 2px dashed #FFB6D9;
+    border-radius: 15px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+#canvasHint {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #C58AA7;
+    text-align: center;
+    pointer-events: none;
+}
+
+/* Trang phục trên bảng phối đồ */
+
+.canvas-item {
+    position: absolute;
+    width: 150px;
+    height: auto;
+    cursor: move;
+    user-select: none;
+    touch-action: none;
+    mix-blend-mode: multiply;
+    box-sizing: border-box;
+}
+
+.canvas-item.selected {
+    outline: 2px dashed #E0218A;
+}
+
+/* Công cụ */
+
+.studio-tools {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.studio-tools button {
+    background-color: #FCE4EC;
+    color: #AD1457;
+    font-size: 13px;
+    padding: 10px 16px;
+}
+
+.studio-tools button:hover {
+    background-color: #E0218A;
+    color: white;
+}
+
+/* Lưu outfit */
+
+.outfit-save {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.outfit-save input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 18px;
+    border: 1px solid #FFB6D9;
+    border-radius: 25px;
+    font-family: inherit;
+}
+
+/* Outfit đã lưu */
+
+.saved-section {
+    padding: 30px 5% 60px;
+}
+
+.saved-section h2 {
+    color: #AD1457;
+}
+
+#savedOutfits {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.saved-card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.saved-preview {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    background-color: #FFF5F9;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.saved-preview img {
+    position: absolute;
+    height: auto;
+    mix-blend-mode: multiply;
+}
+
+.saved-card h3 {
+    color: #AD1457;
+}
+
+.saved-card button {
+    font-size: 13px;
+    margin: 5px;
+}
+
+/* Giao diện điện thoại */
+
+@media (max-width: 800px) {
+
+    .studio-layout {
+        grid-template-columns: 1fr;
+    }
+
+    #studioWardrobe {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        max-height: 250px;
+    }
+
+    .studio-header h1 {
+        font-size: 35px;
+    }
+
+    #outfitCanvas {
+        height: 450px;
+    }
+
+    .outfit-save {
+        flex-wrap: wrap;
+    }
+}
+/* =========================
+   BACKGROUND REMOVAL
+========================= */
+
+#processingStatus {
+    font-size: 13px;
+    color: #AD1457;
+    text-align: center;
+    margin: 12px 0;
+}
+
+#imagePreview {
+    background-color: #FFFFFF;
+    background-image:
+        conic-gradient(
+            #EEEEEE 25%,
+            transparent 0 50%,
+            #EEEEEE 0 75%,
+            transparent 0
+        );
+    background-size: 20px 20px;
+}
+
+.canvas-item,
+.saved-preview img {
+    mix-blend-mode: normal;
+}
+/* Khu vực dán ảnh */
+
+#pasteArea {
+    border: 2px dashed #ECA8CB;
+    background-color: #FFF5F9;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 15px 0;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#pasteArea span {
+    font-size: 30px;
+    color: #E0218A;
+}
+
+#pasteArea p {
+    font-size: 14px;
+    color: #AD1457;
+    margin: 8px 0;
+}
+
+#pasteArea small {
+    color: #80546B;
+    background-color: #FCE4EC;
+    padding: 5px 12px;
+    border-radius: 8px;
+}
+
+#pasteArea:hover,
+#pasteArea:focus {
+    background-color: #FCE4EC;
+    border-color: #E0218A;
+    outline: none;
+}
+/* Nút chỉnh sửa và xóa món đồ */
+
+.card-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.edit-btn {
+    background-color: #FCE4EC;
+    color: #AD1457;
+    border: 1px solid #ECA8CB;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edit-btn:hover {
+    background-color: #E0218A;
+    color: white;
+}
+
+.card-actions button {
+    margin: 0;
+}
+/* Tìm kiếm trang phục trong Mix & Match */
+
+#studioSearch,
+#studioCategory {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ECA8CB;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    color: #AD1457;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+#studioSearch:focus,
+#studioCategory:focus {
+    border-color: #E0218A;
+    box-shadow: 0 0 0 3px #FCE4EC;
+}
+/* Căn ngang hai nút của outfit đã lưu */
+
